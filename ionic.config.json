@@ -1,0 +1,7 @@
+{
+  "name": "Tinder by Temu",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
