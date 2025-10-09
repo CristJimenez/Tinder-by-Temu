@@ -9,8 +9,8 @@ export interface IUser {
     gender: string,
     showGenderProfile: boolean,
     birthDate: string,
-    passions: string,
-    photos: string,
+    passions: { category: string }[],
+    photos: string[],
 }
 
 export interface IAuth extends Pick<IUser, 'email' | 'password'> {}

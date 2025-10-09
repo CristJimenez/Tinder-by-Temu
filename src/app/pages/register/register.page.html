@@ -113,11 +113,13 @@
         <ion-segment-content id="fourth">
           <ion-row>
             <ion-col>
-              <app-input
-              type="text"
-              label="Passions"
-              [control]="passions"
-              ></app-input>
+              @for (option of options; track $index) {
+                <app-chip
+                [value]="option.name"
+                (click)="toggleOptions(option)"
+                >
+                </app-chip>
+              }
             </ion-col>
           </ion-row>
       </ion-segment-content>

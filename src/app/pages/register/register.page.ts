@@ -10,6 +10,30 @@ import { User } from 'src/app/shared/services/user/user';
   standalone: false,
 })
 export class RegisterPage implements OnInit {
+  
+  public options = [
+    { name: 'Harry potter', seleccionado: false },
+    { name: 'Music', seleccionado: false },
+    { name: 'Video games', seleccionado: false },
+    { name: 'Camping', seleccionado: false },
+    { name: 'Beer', seleccionado: false },
+    { name: 'Yoga', seleccionado: false },
+    { name: 'Running', seleccionado: false },
+    { name: 'Travel', seleccionado: false },
+    { name: 'Instagram', seleccionado: false },
+    { name: 'Gym', seleccionado: false },
+    { name: 'J-Pop', seleccionado: false },
+    { name: 'K-Pop', seleccionado: false },
+    { name: 'Skate boarding', seleccionado: false },
+    { name: 'Reading', seleccionado: false },
+    { name: 'Lo-F1', seleccionado: false },
+    { name: 'Hicking', seleccionado: false },
+    { name: 'Meditation', seleccionado: false },
+    { name: 'Sushi', seleccionado: false },
+    { name: 'Basketball', seleccionado: false },
+    { name: 'Football', seleccionado: false },
+    { name: 'Books', seleccionado: false },
+  ];
 
   public name!: FormControl;
   public lastName!: FormControl;
@@ -31,6 +55,10 @@ export class RegisterPage implements OnInit {
 
   ngOnInit() {
     this.initForm();
+  }
+
+  public toggleOptions(option: any) {
+    option.seleccionado = !option.seleccionado;
   }
 
   public backLogin() {
