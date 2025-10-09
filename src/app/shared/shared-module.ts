@@ -6,9 +6,10 @@ import { RouterModule } from '@angular/router';
 import { ButtonComponent } from './components/button/button.component';
 import { LinkComponent } from './components/link/link.component';
 import { User } from './services/user/user';
+import { IconComponent } from './components/icon/icon.component';
 
 const modules = [ IonicModule, ReactiveFormsModule, FormsModule, RouterModule ];
-const components = [ InputComponent, ButtonComponent, LinkComponent ];
+const components = [ InputComponent, ButtonComponent, LinkComponent, IconComponent ];
 const providers = [ User ];
 
 @NgModule({

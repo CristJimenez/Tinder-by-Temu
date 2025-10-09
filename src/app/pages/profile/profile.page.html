@@ -1,5 +1,40 @@
-<ion-content [fullscreen]="true">
-  <div id="container">
-
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div id="header">
+    <ion-row class="ion-justify-content-between">
+      <ion-col size="2">
+        <ion-icon
+        name="chevron-back-outline"
+        size="large"
+        id="icon"
+        (click)="goHome()"
+        ></ion-icon>
+      </ion-col>
+      <ion-col size="2">
+        <ion-icon
+        name="log-out"
+        size="large"
+        id="icon"
+        (click)="logOut()"
+        ></ion-icon>
+      </ion-col>
+    </ion-row>
+  </div>
+  <ion-grid>
+</ion-grid>
+  <h3>Profile</h3>
+  <div id="footer">
+    <ion-grid>
+      <ion-row>
+        <ion-col>
+          <ion-icon name="mail" size="large" id="icon"></ion-icon>
+        </ion-col>
+        <ion-col>
+          <ion-icon name="earth" size="large" id="icon"></ion-icon>
+        </ion-col>
+        <ion-col>
+          <ion-icon name="person-circle" size="large" id="icon"></ion-icon>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
   </div>
 </ion-content>

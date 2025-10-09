@@ -1,6 +1,12 @@
-#container {position: absolute;
+#container {
+  position: absolute;
   left: 0;
   right: 0;
   top: 50%;
   transform: translateY(-50%);
+  background-color: #fd5068;
+}
+
+#color {
+  --background: #fd5068;
 }

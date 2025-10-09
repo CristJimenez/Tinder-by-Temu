@@ -40,6 +40,7 @@ export class RegisterPage implements OnInit {
   public async doRegister() {
     await this.userSrv.create(this.registerForm.value);
     this.registerForm.reset();
+    this.router.navigate(['/login']);
   }
 
   public initForm() {

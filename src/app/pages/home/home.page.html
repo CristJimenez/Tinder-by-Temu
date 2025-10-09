@@ -1,16 +1,34 @@
 <ion-content [fullscreen]="true" class="ion-padding">
+  <div id="header">
+    <ion-icon name="water-outline" color="light"></ion-icon>
+  </div>
   <h3>Discover</h3>
-  <div id="footer" class="ion-padding">
-    <ion-segment value="default">
-      <ion-segment-button value="default">
-        <ion-icon name="mail"></ion-icon>
-      </ion-segment-button>
-      <ion-segment-button value="segment">
-        <ion-icon name="earth"></ion-icon>
-      </ion-segment-button>
-      <ion-segment-button value="profile">
-        <ion-icon name="person-circle"></ion-icon>
-      </ion-segment-button>
-    </ion-segment>
+  <div id="footer">
+    <ion-grid>
+      <ion-row>
+        <ion-col>
+          <ion-icon
+          name="mail"
+          size="large"
+          id="icon"
+          ></ion-icon>
+        </ion-col>
+        <ion-col>
+          <ion-icon
+          name="earth"
+          size="large"
+          id="icon"
+          ></ion-icon>
+        </ion-col>
+        <ion-col>
+          <ion-icon
+          name="person-circle"
+          size="large"
+          id="icon"
+          (click)="goProfile()"
+          ></ion-icon>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
   </div>
 </ion-content>

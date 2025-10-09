@@ -1,4 +1,7 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+import { Loading } from 'src/app/core/providers/loading/loading';
+import { User } from 'src/app/shared/services/user/user';
 
 @Component({
   selector: 'app-profile',
@@ -8,9 +11,28 @@ import { Component, OnInit } from '@angular/core';
 })
 export class ProfilePage implements OnInit {
 
-  constructor() { }
+  constructor(
+    private loadingSrv: Loading,
+    private userSrv: User,
+    private readonly router: Router
+  ) { }
 
   ngOnInit() {
   }
+
+  public goHome() {
+    this.router.navigate(['/home']);
+  }
+
+  public async logOut() {
+    await this.loadingSrv.present({
+      msg: "Log Out...",
+    });
+    await this.userSrv.logOut()
+    await this.loadingSrv.dimiss();
+    this.router.navigate(['/']);
+    localStorage.removeItem("uid");
+  }
+
 
 }
