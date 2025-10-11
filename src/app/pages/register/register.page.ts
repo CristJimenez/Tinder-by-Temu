@@ -10,6 +10,8 @@ import { User } from 'src/app/shared/services/user/user';
   standalone: false,
 })
 export class RegisterPage implements OnInit {
+
+  public dateMax = new Date().toISOString;
   
   public options = [
     { name: 'Harry potter', seleccionado: false },
@@ -59,6 +61,16 @@ export class RegisterPage implements OnInit {
 
   public toggleOptions(option: any) {
     option.seleccionado = !option.seleccionado;
+
+    const selected = this.passions.value || [];
+
+  if (option.seleccionado) {
+    this.passions.setValue([...selected, option.name]);
+  } else {
+    this.passions.setValue(selected.filter((p: string) => p !== option.name));
+  }
+
+  this.passions.markAsTouched();
   }
 
   public backLogin() {
@@ -81,7 +93,7 @@ export class RegisterPage implements OnInit {
     this.gender = new FormControl('', [Validators.required]);
     this.showGenderProfile = new FormControl('', [Validators.required]);
     this.birthDate = new FormControl('', [Validators.required]);
-    this.passions = new FormControl('', [Validators.required]);
+    this.passions = new FormControl([], [Validators.required]);
     this.photos = new FormControl('', [Validators.required]);
     this.registerForm = new FormGroup({
       name: this.name,

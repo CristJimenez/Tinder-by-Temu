@@ -8,6 +8,10 @@
     ></ion-icon>
   </div>
 
+  <app-img
+  src="assets/tinder-cropped.svg"
+  ></app-img>
+
   <div id="container">
     <form
     [formGroup]="registerForm"
@@ -15,6 +19,7 @@
     <ion-grid>
       <ion-segment-view>
         <ion-segment-content id="first">
+          <h2>My Information</h2>
           <ion-row>
             <ion-col>
               <app-input
@@ -77,40 +82,70 @@
           </ion-row>
         </ion-segment-content>
         <ion-segment-content id="second">
+          <h2>I am a</h2>
           <ion-row>
             <ion-col>
               <app-input
               type="text"
-              label="Gender"
-              placeholder="Man"
+              label="City"
+              placeholder="Cartagena"
               [control]="gender"
               ></app-input>
+              <app-input
+              type="text"
+              label="City"
+              placeholder="Cartagena"
+              [control]="showGenderProfile"
+              ></app-input>
+              <!-- <app-chip
+              value="WOMAN"
+              ></app-chip>
+            </ion-col>
+            <ion-col>
+              <app-chip
+              value="MAN"
+              ></app-chip>
             </ion-col>
           </ion-row>
           <ion-row>
             <ion-col>
-              <app-input
-              type="text"
-              label="Show gender"
-              placeholder="true"
-              [control]="showGenderProfile"
-              ></app-input>
+              <ion-checkbox
+              labelPlacement="end"
+              color="light">
+              </ion-checkbox>
+              <label
+              style="color: white;
+              margin-left: 4px;"
+              >
+                Show my gender on my profile
+              </label> -->
             </ion-col>
           </ion-row>
         </ion-segment-content>
         <ion-segment-content id="third">
+          <h2>My Birthdate is</h2>
           <ion-row>
             <ion-col>
               <app-input
               type="text"
-              label="Birth date"
-              placeholder="13/10/2005"
+              label="City"
+              placeholder="Cartagena"
               [control]="birthDate"
               ></app-input>
+              <!-- <ion-datetime-button datetime="datetime"></ion-datetime-button>
+              <ion-modal [keepContentsMounted]="true">
+                <ng-template>
+                  <ion-datetime
+                  id="datetime"
+                  [max]="dateMax"
+                  ></ion-datetime>
+                </ng-template>
+              </ion-modal> -->
             </ion-col>
           </ion-row>
         </ion-segment-content>
         <ion-segment-content id="fourth">
+          <h2>Passions</h2>
           <ion-row>
             <ion-col>
               @for (option of options; track $index) {
@@ -124,6 +159,7 @@
           </ion-row>
       </ion-segment-content>
       <ion-segment-content id="fifth">
+        <h2>Add Media</h2>
         <ion-row>
           <ion-col>
             <app-input

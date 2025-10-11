@@ -8,9 +8,10 @@ import { LinkComponent } from './components/link/link.component';
 import { User } from './services/user/user';
 import { IconComponent } from './components/icon/icon.component';
 import { ChipComponent } from './components/chip/chip.component';
+import { ImgComponent } from './components/img/img.component';
 
 const modules = [ IonicModule, ReactiveFormsModule, FormsModule, RouterModule ];
-const components = [ InputComponent, ButtonComponent, LinkComponent, IconComponent, ChipComponent ];
+const components = [ InputComponent, ButtonComponent, LinkComponent, IconComponent, ChipComponent, ImgComponent ];
 const providers = [ User ];
 
 @NgModule({
